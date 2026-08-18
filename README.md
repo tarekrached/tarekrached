@@ -8,6 +8,7 @@ I build and run data platform teams: most recently at Equilibrium Energy (energy
 - [chartsam](https://github.com/tarekrached/chartsam): NOAA chart 18649 (Entrance to San Francisco Bay) as an offline PWA with live GPS position, for when I'm out on the water; built because the official PDF is big enough to reliably crash an iPhone viewer
 - [eat-my-shorts](https://github.com/tarekrached/eat-my-shorts): when do I have to leave my desk to catch the train, and what time will I be home? Real-time BART departures as a home-screen PWA
 - [hot-tub-time-machine](https://github.com/tarekrached/hot-tub-time-machine): water-chemistry tracker with a test wizard and dosing math
+- [esphome-sram-axs](https://github.com/tarekrached/esphome-sram-axs): SRAM AXS (eTap) battery levels in Home Assistant, decoded on the ESP32; no pairing, no app
 
 pbz and hot-tub-time-machine were built almost entirely with coding agents; the commit and PR histories show the process.
 
